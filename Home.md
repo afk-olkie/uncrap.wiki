@@ -16,7 +16,7 @@ There will be an `UncrapCore` which will include things like parsers, and other 
 
 
 # Contributing
-see here.
+see [here](https://github.com/afk-olkie/uncrap/wiki/Contributing).
 
 # Design Decisions
 
