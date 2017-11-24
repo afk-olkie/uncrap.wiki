@@ -73,11 +73,10 @@ The below are of primary interest:
 * https://github.com/airbnb/javascript#blocks
 
 
-### Additional useful guides
+## Additional useful guides
 * We use gitflow for branching model: see https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
 * We use forking workflow: https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow
+* https://webpack.js.org/guides/author-libraries/
 
-# Useful reads for developers
-
-## webpack
-https://webpack.js.org/guides/author-libraries/
+## Next steps
+* Go build it! https://github.com/afk-olkie/uncrap/wiki/Building
