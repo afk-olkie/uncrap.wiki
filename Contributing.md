@@ -79,4 +79,4 @@ The below are of primary interest:
 * https://webpack.js.org/guides/author-libraries/
 
 ## Next steps
-* Go build it! https://github.com/afk-olkie/uncrap/wiki/Building
+* Go [build it!](https://github.com/afk-olkie/uncrap/wiki/Building)
