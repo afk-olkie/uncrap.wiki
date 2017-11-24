@@ -1,3 +1,6 @@
+## Read Contributing First
+* See [https://github.com/afk-olkie/uncrap/wiki/Contributing](Contributing)
+
 ## Setting up development environment
 * install `node.js`: https://nodejs.org/en/download/
 * from project root directory, run `npm install` to automatically install development dependencies.
