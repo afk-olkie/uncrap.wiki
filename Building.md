@@ -1,5 +1,5 @@
 ## Read Contributing First
-* See [https://github.com/afk-olkie/uncrap/wiki/Contributing](Contributing)
+* See [Contributing](https://github.com/afk-olkie/uncrap/wiki/Contributing)
 
 ## Setting up development environment
 * install `node.js`: https://nodejs.org/en/download/
